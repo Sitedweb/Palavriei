@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Biblioteca Pública – 60 Livros</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap');
+    
+    body {
+      background: linear-gradient(135deg, #faf5eb 0%, #f0e6d2 100%);
+      font-family: 'Montserrat', sans-serif;
+      margin: 0; padding: 40px 20px;
+      color: #5a4631;
+    }
+
+    h1 {
+      text-align: center; font-size: 2.4rem; font-weight: 700;
+      margin-bottom: 30px;
+      color: #7b6f4f;
+      text-shadow: 1px 1px 2px rgba(0,0,0,0.1);
+    }
+
+    .scroll-container {
+      display: flex;
+      overflow-x: auto;
+      padding-bottom: 20px;
+      gap: 15px;
+      scrollbar-width: thin;
+      scrollbar-color: #a38f6e transparent;
+    }
+
+    .scroll-container::-webkit-scrollbar {
+      height: 8px;
+    }
+
+    .scroll-container::-webkit-scrollbar-track {
+      background: transparent;
+    }
+
+    .scroll-container::-webkit-scrollbar-thumb {
+      background-color: #a38f6e;
+      border-radius: 4px;
+    }
+
+    .livro {
+      flex: 0 0 auto;
+      width: 100px;
+      background: white;
+      border-radius: 16px;
+      box-shadow: 0 6px 20px rgba(163, 145, 110, 0.25);
+      padding: 10px;
+      text-align: center;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      cursor: pointer;
+    }
+
+    .livro:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 12px 36px rgba(163,145,110,0.45);
+    }
+
+    .capa {
+      width: 80px; height: 120px;
+      object-fit: cover;
+      border-radius: 6px;
+      margin-bottom: 8px;
+      box-shadow: 0 2px 6px rgba(163,145,110,0.3);
+    }
+
+    .titulo {
+      font-weight: 700; font-size: 0.85rem; color: #5a4631;
+      margin-bottom: 2px;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .autor {
+      font-size: 0.75rem; color: #8c7f58; font-style: italic;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+      display: block;
+    }
+
+    /* Estilo do botão de voltar */
+    .voltar-container {
+      text-align: center;
+      margin-top: 500px;
+    }
+
+    .botao-voltar {
+      display: inline-block;
+      background-color: #800020; /* vermelho vinho */
+      color: white;
+      font-weight: 700;
+      padding: 12px 24px;
+      border-radius: 8px;
+      text-decoration: none;
+      transition: background-color 0.3s ease, transform 0.2s ease;
+    }
+
+    .botao-voltar:hover {
+      background-color: #5a0015;
+      transform: scale(1.05);
+    }
+  </style>
+</head>
+<body>
+  <h1>Biblioteca</h1>
+  
+  <div class="scroll-container">
+    <!-- Livro Frankenstein com link para página local -->
+    <div class="livro">
+      <a href="Livro Frankeinsteim.html">
+        <img src="https://www.gutenberg.org/cache/epub/84/pg84.cover.medium.jpg" alt="Frankenstein" class="capa"/>
+        <div class="titulo">Frankenstein</div>
+        <div class="autor">Mary Shelley</div>
+      </a>
+    </div>
+ 
+    <div class="livro">
+      <a href="Moby Dick.html">
+        <img src="https://www.gutenberg.org/cache/epub/2701/pg2701.cover.medium.jpg" alt="Frankenstein" class="capa"/>
+        <div class="titulo">Moby Dick; Or, The Whale</div>
+        <div class="autor"> Herman Melville </div>
+      </a>
+    </div>
+
+
+    <div class="livro">
+      <a href="Crime e Castigo.html">
+        <img src="https://www.gutenberg.org/cache/epub/2554/pg2554.cover.medium.jpg" alt="Frankenstein" class="capa"/>
+        <div class="titulo">Crime and Punishment</div>
+        <div class="autor"> Fyodor Dostoyevsky </div>
+      </a>
+    </div>
+    
+     
+    <div class="livro">
+      <a href="JUDAS, O OBSCURO.html">
+        <img src="https://www.gutenberg.org/cache/epub/153/images/cover.jpg" alt="Frankenstein" class="capa"/>
+        <div class="titulo">JUDE THE OBSCURE</div>
+        <div class="autor">  Thomas Hardy </div>
+      </a>
+    </div>
+
+    <div class="livro">
+  <a href="GreatExpectations.html">
+    <img src="https://www.gutenberg.org/cache/epub/1400/pg1400.cover.medium.jpg" alt="Great Expectations" class="capa"/>
+    <div class="titulo">Great Expectations</div>
+    <div class="autor">Charles Dickens</div>
+  </a>
+</div>
+
+<div class="livro">
+  <a href="TheWonderfulWizardOfOz.html">
+    <img src="https://www.gutenberg.org/cache/epub/55/pg55.cover.medium.jpg" alt="The Wonderful Wizard of Oz" class="capa"/>
+    <div class="titulo">The Wonderful Wizard of Oz</div>
+    <div class="autor">L. Frank Baum</div>
+  </a>
+</div>
+
+<div class="livro">
+  <a href="Beowulf.html">
+    <img src="https://www.gutenberg.org/cache/epub/16328/pg16328.cover.medium.jpg" alt="Beowulf" class="capa"/>
+    <div class="titulo">Beowulf: An Anglo‑Saxon Epic Poem</div>
+    <div class="autor">J. Lesslie Hall (tradução)</div>
+  </a>
+</div>
+
+<div class="livro">
+  <a href="ThePictureOfDorianGray.html">
+    <img src="https://www.gutenberg.org/cache/epub/174/pg174.cover.medium.jpg" alt="The Picture of Dorian Gray" class="capa"/>
+    <div class="titulo">The Picture of Dorian Gray</div>
+    <div class="autor">Oscar Wilde</div>
+  </a>
+</div>
+
+
+
+     
+
+    <!-- Outros livros continuam aqui normalmente... -->
+  </div>
+
+  <!-- Botão de voltar -->
+  <div class="voltar-container">
+    <a href="Página de Acesso.html" class="botao-voltar">Voltar para o início</a>
+  </div>
+</body>
+</html>

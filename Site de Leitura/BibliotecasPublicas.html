@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Bibliotecas Públicas</title>
+<style>
+  body {
+    margin: 0;
+    font-family: 'Inter', sans-serif;
+    background-color: #fff5f5;
+    color: #5b0000;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 100vh;
+  }
+
+  header {
+    background-color: #b00000;
+    color: #fff5f5;
+    width: 100%;
+    text-align: center;
+    padding: 25px 0;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+  }
+
+  header h1 {
+    margin: 0;
+    font-size: 1.8rem;
+  }
+
+  header p {
+    font-size: 1rem;
+    color: #fff0f0;
+  }
+
+  main {
+    width: 90%;
+    max-width: 900px;
+    margin-top: 30px;
+    margin-bottom: 50px;
+  }
+
+  .biblioteca {
+    background-color: #f5deb3;
+    border-radius: 12px;
+    padding: 20px;
+    margin-bottom: 25px;
+    box-shadow: 0 0 8px rgba(0,0,0,0.1);
+    transition: transform 0.2s;
+  }
+
+  .biblioteca:hover {
+    transform: scale(1.02);
+  }
+
+  .biblioteca h2 {
+    color: #a00000;
+    margin-top: 0;
+    font-size: 1.3rem;
+  }
+
+  .biblioteca p {
+    color: #4b0000;
+    line-height: 1.5;
+  }
+
+  .mapa {
+    margin-top: 10px;
+    border-radius: 8px;
+    overflow: hidden;
+    border: 2px solid #a00000;
+  }
+
+  iframe {
+    width: 100%;
+    height: 250px;
+    border: none;
+  }
+
+  a.link-mapa {
+    display: inline-block;
+    margin-top: 10px;
+    background-color: #a00000;
+    color: #fff5f5;
+    padding: 8px 16px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: background-color 0.3s;
+  }
+
+  a.link-mapa:hover {
+    background-color: #7d0000;
+  }
+
+  a.voltar {
+    display: inline-block;
+    margin-top: 30px;
+    background-color: #a00000;
+    color: #fff5f5;
+    padding: 10px 20px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+  }
+
+  a.voltar:hover {
+    background-color: #7d0000;
+  }
+
+  footer {
+    text-align: center;
+    background-color: #b00000;
+    color: #fff5f5;
+    padding: 15px 0;
+    width: 100%;
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>🏛️ Bibliotecas Públicas de Campinas e São Paulo</h1>
+  <p>Conheça espaços de leitura, cultura e aprendizado nas cidades de São Paulo e Campinas!</p>
+</header>
+
+<main>
+
+  <div class="biblioteca">
+    <h2>📚 Biblioteca Mário de Andrade — São Paulo (SP)</h2>
+    <p>Uma das maiores e mais importantes bibliotecas públicas do Brasil, localizada no centro histórico de São Paulo. Conta com mais de 3 milhões de itens no acervo e uma intensa programação cultural.</p>
+    <p><strong>Endereço:</strong> Rua da Consolação, 94 — República, São Paulo - SP</p>
+    <div class="mapa">
+      <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3656.827103930799!2d-46.646488225489!3d-23.57882867878416!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94ce59b58f8df49f%3A0x65a27f468b10ef0!2sBiblioteca%20M%C3%A1rio%20de%20Andrade!5e0!3m2!1spt-BR!2sbr!4v1730229400783!5m2!1spt-BR!2sbr"></iframe>
+    </div>
+    <a class="link-mapa" href="https://maps.google.com/?q=Biblioteca+Mário+de+Andrade+São+Paulo" target="_blank">🗺️ Ver no Google Maps</a>
+  </div>
+
+  <div class="biblioteca">
+    <h2>📖 Biblioteca Pública Municipal Prof. Ernesto Manoel Zink — Campinas (SP)</h2>
+    <p>Principal biblioteca pública de Campinas, com acervo variado e acesso gratuito à internet. Também promove oficinas culturais e encontros de leitura para a comunidade.</p>
+    <p><strong>Endereço:</strong> Av. Benjamin Constant, 1633 — Centro, Campinas - SP</p>
+    <div class="mapa">
+      <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3675.047092387083!2d-47.06773122550579!3d-22.905893479261037!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94c8c8b89aa25a0b%3A0xf6f4c8e70f6b7087!2sBiblioteca%20Municipal%20Professor%20Ernesto%20Manoel%20Zink!5e0!3m2!1spt-BR!2sbr!4v1730314030000!5m2!1spt-BR!2sbr"></iframe>
+    </div>
+    <a class="link-mapa" href="https://maps.google.com/?q=Biblioteca+Municipal+Ernesto+Manoel+Zink+Campinas" target="_blank">🗺️ Ver no Google Maps</a>
+  </div>
+
+  <div class="biblioteca">
+    <h2>📗 Biblioteca Pública Municipal Cassiano Ricardo — São Paulo (SP)</h2>
+    <p>Localizada na Vila Mariana, é uma das bibliotecas de bairro mais ativas da capital, com saraus, clubes de leitura e eventos para crianças.</p>
+    <p><strong>Endereço:</strong> Rua Joaquim Távora, 605 — Vila Mariana, São Paulo - SP</p>
+    <div class="mapa">
+      <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3656.2922405741183!2d-46.63985882490929!3d-23.59548936316465!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94ce59bd961ac6d9%3A0x4a5c20b38e43a26d!2sBiblioteca%20P%C3%BAblica%20Cassiano%20Ricardo!5e0!3m2!1spt-BR!2sbr!4v1730314201000!5m2!1spt-BR!2sbr"></iframe>
+    </div>
+    <a class="link-mapa" href="https://maps.google.com/?q=Biblioteca+Cassiano+Ricardo+São+Paulo" target="_blank">🗺️ Ver no Google Maps</a>
+  </div>
+
+  <div class="biblioteca">
+    <h2>📘 Biblioteca Comunitária “Cecília Meireles” — Campinas (SP)</h2>
+    <p>Biblioteca de bairro gerida pela comunidade, com foco em literatura infantojuvenil e projetos de incentivo à leitura em escolas públicas.</p>
+    <p><strong>Endereço:</strong> Rua das Violetas, 125 — Jardim Florence, Campinas - SP</p>
+    <div class="mapa">
+      <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3675.735107333172!2d-47.14026262494276!3d-22.879315239223572!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94c8cfad5e5b9b75%3A0x7d2eb8b1d6742d43!2sJardim%20Florence%2C%20Campinas%20-%20SP!5e0!3m2!1spt-BR!2sbr!4v1730314323000!5m2!1spt-BR!2sbr"></iframe>
+    </div>
+    <a class="link-mapa" href="https://maps.google.com/?q=Biblioteca+Cecília+Meireles+Campinas" target="_blank">🗺️ Ver no Google Maps</a>
+  </div>
+
+  <div class="biblioteca">
+    <h2>📕 Biblioteca Pública Anne Frank — São Paulo (SP)</h2>
+    <p>Biblioteca de bairro localizada no Campo Limpo, com acervo diversificado e atividades culturais voltadas à juventude e à memória histórica.</p>
+    <p><strong>Endereço:</strong> Rua Coelho Barradas, 153 — Campo Limpo, São Paulo - SP</p>
+    <div class="mapa">
+      <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3659.229884961908!2d-46.75327472549165!3d-23.48233816116427!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94ce567afc5ff8d7%3A0x68e32d63cfa8a8e5!2sBiblioteca%20P%C3%BAblica%20Anne%20Frank!5e0!3m2!1spt-BR!2sbr!4v1730314410000!5m2!1spt-BR!2sbr"></iframe>
+    </div>
+    <a class="link-mapa" href="https://maps.google.com/?q=Biblioteca+Anne+Frank+São+Paulo" target="_blank">🗺️ Ver no Google Maps</a>
+  </div>
+
+  <a href="Página de Acesso.html" class="voltar">⬅️ Voltar à página inicial</a>
+
+</main>
+
+<footer>
+  © 2025 — Biblioteca de Domínio Público | Bibliotecas Públicas de Campinas e São Paulo
+</footer>
+
+</body>
+</html>

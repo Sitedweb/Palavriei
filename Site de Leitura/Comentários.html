@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>📚 Avaliações dos Leitores</title>
+<style>
+  body {
+    margin: 0;
+    font-family: 'Inter', sans-serif;
+    background-color: #fff5f5;
+    color: #5b0000;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 100vh;
+  }
+
+  header {
+    background-color: #b00000;
+    color: #fff5f5;
+    width: 100%;
+    text-align: center;
+    padding: 25px 0;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+  }
+
+  header h1 {
+    margin: 0;
+    font-size: 1.8rem;
+  }
+
+  main {
+    width: 90%;
+    max-width: 800px;
+    margin-top: 30px;
+    margin-bottom: 60px;
+  }
+
+  .comentario {
+    background-color: #f5deb3;
+    border-radius: 12px;
+    padding: 20px;
+    margin-bottom: 25px;
+    box-shadow: 0 0 8px rgba(0,0,0,0.1);
+    transition: transform 0.2s;
+  }
+
+  .comentario:hover {
+    transform: scale(1.02);
+  }
+
+  .comentario h2 {
+    margin: 0;
+    color: #a00000;
+    font-size: 1.2rem;
+  }
+
+  .comentario p {
+    margin-top: 10px;
+    color: #4b0000;
+    line-height: 1.5;
+  }
+
+  .autor {
+    margin-top: 8px;
+    font-style: italic;
+    font-size: 0.9rem;
+    color: #5b0000;
+  }
+
+  .estrelas {
+    color: gold;
+    margin-top: 8px;
+  }
+
+  /* Formulário */
+  .avaliacao-form {
+    background-color: #ffe5b4;
+    border-radius: 12px;
+    padding: 25px;
+    margin-top: 40px;
+    box-shadow: 0 0 8px rgba(0,0,0,0.1);
+  }
+
+  .avaliacao-form h3 {
+    margin-top: 0;
+    color: #a00000;
+  }
+
+  .rating {
+    display: flex;
+    flex-direction: row-reverse;
+    justify-content: flex-end;
+  }
+
+  .rating input {
+    display: none;
+  }
+
+  .rating label {
+    font-size: 25px;
+    color: #ccc;
+    cursor: pointer;
+    transition: color 0.2s;
+  }
+
+  .rating input:checked ~ label,
+  .rating label:hover,
+  .rating label:hover ~ label {
+    color: gold;
+  }
+
+  textarea {
+    width: 100%;
+    margin-top: 10px;
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #a00000;
+    resize: none;
+    font-family: inherit;
+  }
+
+  button {
+    margin-top: 10px;
+    padding: 10px 20px;
+    background-color: #a00000;
+    color: #fff5f5;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+  }
+
+  button:hover {
+    background-color: #7d0000;
+  }
+
+  a.voltar {
+    display: inline-block;
+    margin-top: 30px;
+    background-color: #a00000;
+    color: #fff5f5;
+    padding: 10px 20px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+  }
+
+  a.voltar:hover {
+    background-color: #7d0000;
+  }
+
+  footer {
+    text-align: center;
+    background-color: #b00000;
+    color: #fff5f5;
+    padding: 15px 0;
+    width: 100%;
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>⭐ Avaliações dos Leitores</h1>
+  <p>Veja o que outros leitores acharam e deixe sua própria avaliação!</p>
+</header>
+
+<main id="lista-avaliacoes">
+
+  <!-- Frankenstein -->
+  <div class="comentario">
+    <h2>Frankenstein — Mary Shelley</h2>
+    <div class="estrelas">★★★★★</div>
+    <p>"Uma reflexão sobre criação, responsabilidade e solidão. Brilhante ao unir terror e filosofia."</p>
+  </div>
+  <div class="comentario">
+    <h2>Frankenstein — Mary Shelley</h2>
+    <div class="estrelas">★★★☆☆</div>
+    <p>"Um clássico que faz pensar sobre humanidade e empatia. Algumas partes são densas, mas vale muito a pena."</p>
+  </div>
+
+  <!-- Moby Dick -->
+  <div class="comentario">
+    <h2>Moby Dick — Herman Melville</h2>
+    <div class="estrelas">★★★★☆</div>
+    <p>"Uma verdadeira odisseia marítima. Muita intensidade na busca obsessiva do Capitão Ahab."</p>
+  </div>
+  <div class="comentario">
+    <h2>Moby Dick — Herman Melville</h2>
+    <div class="estrelas">★★☆☆☆</div>
+    <p>"Interessante, mas achei a leitura um pouco arrastada em algumas partes.</p>
+  </div>
+
+  <!-- Crime e Castigo -->
+  <div class="comentario">
+    <h2>Crime e Castigo — Fyodor Dostoiévski</h2>
+    <div class="estrelas">★★★★★</div>
+    <p>"Achei uma viagem pela mente humana. Um personagem que nos faz questionar moral, culpa e redenção. Obra-prima!"</p>
+  </div>
+  <div class="comentario">
+    <h2>Crime e Castigo — Fyodor Dostoiévski</h2>
+    <div class="estrelas">★★★★☆</div>
+    <p>"Complexo, mas extremamente gratificante. Me fez mergulhar nas sombras da consciência humana."</p>
+  </div>
+
+  <!-- Jude the Obscure -->
+  <div class="comentario">
+    <h2>Jude the Obscure — Thomas Hardy</h2>
+    <div class="estrelas">★★★★☆</div>
+    <p>"Trágico e emocionante. Retrata a luta de um homem contra as limitações impostas pela sociedade e pelo destino. Um livro que corta o coração."</p>
+  </div>
+  <div class="comentario">
+    <h2>Jude the Obscure — Thomas Hardy</h2>
+    <div class="estrelas">★★★☆☆</div>
+    <p>"Triste, mas muito bonito. A escrita é intensa e melancólica. Não é para todos os momentos."</p>
+  </div>
+
+  <!-- Great Expectations -->
+  <div class="comentario">
+    <h2>Great Expectations — Charles Dickens</h2>
+    <div class="estrelas">★★★★☆</div>
+    <p>"Uma história de crescimento e esperança com personagens marcantes."</p>
+  </div>
+  <div class="comentario">
+    <h2>Great Expectations — Charles Dickens</h2>
+    <div class="estrelas">★★★★★</div>
+    <p> Adorei o desenvolvimento do protagonista e a ambientação da época."</p>
+    <p class="autor">— Clara Martins.</p>
+  </div>
+
+  <!-- The Wonderful Wizard of Oz -->
+  <div class="comentario">
+    <h2>The Wonderful Wizard of Oz — L. Frank Baum</h2>
+    <div class="estrelas">★★★★★</div>
+    <p>"Uma fábula encantadora. A amizade e a busca pelo lar é simplesmente mágico!"</p>
+  </div>
+  <div class="comentario">
+    <h2>The Wonderful Wizard of Oz — L. Frank Baum</h2>
+    <div class="estrelas">★★★★☆</div>
+    <p>Encantador e cheio de mensagens positivas.</p>
+  </div>
+
+  <!-- Beowulf -->
+  <div class="comentario">
+    <h2>Beowulf — J. Lesslie Hall (trad.)</h2>
+    <div class="estrelas">★★★☆☆</div>
+    <p>"Muito boa essa literatura inglesa. A poesia, o heroísmo e a força mítica."</p>
+  </div>
+  <div class="comentario">
+    <h2>Beowulf — J. Lesslie Hall (trad.)</h2>
+    <div class="estrelas">★★★★☆</div>
+    <p>"Um poema épico. A tradução é boa, mas o ritmo pode ser difícil para quem não está acostumado."</p>
+  </div>
+
+  <!-- Dorian Gray -->
+  <div class="comentario">
+    <h2>The Picture of Dorian Gray — Oscar Wilde</h2>
+    <div class="estrelas">★★★★★</div>
+    <p>"Elegante, provocador e cheio de ironia. Mostra o preço da busca eterna pela beleza."</p>
+  </div>
+  <div class="comentario">
+    <h2>The Picture of Dorian Gray — Oscar Wilde</h2>
+    <div class="estrelas">★★★★☆</div>
+    <p> Leitura que te faz refletir."</p>
+    <p class="autor">— Helena Fagundes.</p>
+  </div>
+
+  <!-- Formulário -->
+  <div class="avaliacao-form">
+    <h3>📖 Deixe sua avaliação</h3>
+    <label for="livro">Nome do livro:</label><br>
+    <input type="text" id="livro" placeholder="Ex: Frankenstein " style="width:100%;padding:8px;border-radius:8px;border:1px solid #a00000;margin-top:5px;"><br><br>
+
+    <label>Sua nota:</label>
+    <div class="rating">
+      <input type="radio" name="estrela" id="estrela5" value="5"><label for="estrela5">★</label>
+      <input type="radio" name="estrela" id="estrela4" value="4"><label for="estrela4">★</label>
+      <input type="radio" name="estrela" id="estrela3" value="3"><label for="estrela3">★</label>
+      <input type="radio" name="estrela" id="estrela2" value="2"><label for="estrela2">★</label>
+      <input type="radio" name="estrela" id="estrela1" value="1"><label for="estrela1">★</label>
+    </div>
+
+    <textarea id="comentario" rows="4" placeholder="Escreva seu comentário..."></textarea>
+    <button onclick="enviarAvaliacao()">Enviar Avaliação</button>
+    <p id="mensagem" style="margin-top:10px; color:#5b0000; font-weight:bold;"></p>
+  </div>
+
+  <a href="Página de Acesso.html" class="voltar">⬅️ Voltar à página inicial</a>
+
+</main>
+
+<footer>
+  © 2025 — Biblioteca de Domínio Público | Projeto Educacional SENAC
+</footer>
+
+<script>
+// Funções para salvar e carregar comentários no Local Storage
+function salvarComentarios(comentarios) {
+  localStorage.setItem('avaliacoes', JSON.stringify(comentarios));
+}
+
+function carregarComentarios() {
+  const dados = localStorage.getItem('avaliacoes');
+  return dados ? JSON.parse(dados) : [];
+}
+
+// Função para criar um comentário na tela
+function criarComentario({livro, comentario, estrela, timestamp}) {
+  const main = document.querySelector('main');
+  const novaDiv = document.createElement('div');
+  novaDiv.classList.add('comentario');
+
+  const h2 = document.createElement('h2');
+  h2.textContent = livro;
+  novaDiv.appendChild(h2);
+
+  const estrelasDiv = document.createElement('div');
+  estrelasDiv.classList.add('estrelas');
+  estrelasDiv.textContent = '★'.repeat(estrela) + '☆'.repeat(5 - estrela);
+  novaDiv.appendChild(estrelasDiv);
+
+  const pComentario = document.createElement('p');
+  pComentario.textContent = comentario;
+  novaDiv.appendChild(pComentario);
+
+  const tempoDiv = document.createElement('p');
+  tempoDiv.style.fontStyle = 'italic';
+  tempoDiv.style.fontSize = '0.9rem';
+  tempoDiv.style.color = '#5b0000';
+  novaDiv.appendChild(tempoDiv);
+
+  const btnRemover = document.createElement('button');
+  btnRemover.textContent = "🗑️ Remover";
+  btnRemover.style.marginTop = "10px";
+  btnRemover.onclick = () => {
+    novaDiv.remove();
+    // Remove do Local Storage
+    const avaliacoes = carregarComentarios().filter(c => c.timestamp !== timestamp);
+    salvarComentarios(avaliacoes);
+  };
+  novaDiv.appendChild(btnRemover);
+
+  main.insertBefore(novaDiv, document.querySelector('.avaliacao-form'));
+
+  // Contagem regressiva de 10 minutos
+  let tempoRestante = 600 - Math.floor((Date.now()/1000) - timestamp); // tempo restante
+  if(tempoRestante > 0){
+    tempoDiv.textContent = `⏳ Tempo restante: ${Math.floor(tempoRestante / 60)}:${('0' + (tempoRestante % 60)).slice(-2)}`;
+
+    const contador = setInterval(() => {
+      tempoRestante--;
+      if(tempoRestante <= 0){
+        clearInterval(contador);
+        novaDiv.remove();
+        const avaliacoes = carregarComentarios().filter(c => c.timestamp !== timestamp);
+        salvarComentarios(avaliacoes);
+      } else {
+        tempoDiv.textContent = `⏳ Tempo restante: ${Math.floor(tempoRestante / 60)}:${('0' + (tempoRestante % 60)).slice(-2)}`;
+      }
+    }, 1000);
+  } else {
+    tempoDiv.textContent = "⏳ Tempo esgotado";
+    btnRemover.remove();
+  }
+}
+
+// Função chamada ao enviar avaliação
+function enviarAvaliacao() {
+  const livro = document.getElementById('livro').value.trim();
+  const comentario = document.getElementById('comentario').value.trim();
+  const estrela = document.querySelector('input[name="estrela"]:checked');
+  const msg = document.getElementById('mensagem');
+
+  if (!livro || !comentario || !estrela) {
+    msg.textContent = "⚠️ Por favor, preencha todos os campos e selecione uma nota.";
+    return;
+  }
+
+  msg.textContent = `✅ Obrigado pela sua avaliação de "${livro}"! Sua nota: ${estrela.value} estrela(s).`;
+
+  const timestamp = Math.floor(Date.now()/1000);
+  const novaAvaliacao = {livro, comentario, estrela: parseInt(estrela.value), timestamp};
+
+  // Salva no Local Storage
+  const avaliacoes = carregarComentarios();
+  avaliacoes.push(novaAvaliacao);
+  salvarComentarios(avaliacoes);
+
+  // Cria na tela
+  criarComentario(novaAvaliacao);
+
+  // Limpa os campos
+  document.getElementById('livro').value = '';
+  document.getElementById('comentario').value = '';
+  estrela.checked = false;
+}
+
+// Carrega avaliações salvas ao abrir a página
+window.addEventListener('DOMContentLoaded', () => {
+  const avaliacoes = carregarComentarios();
+  avaliacoes.forEach(c => criarComentario(c));
+});
+</script>
